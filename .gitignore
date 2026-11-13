@@ -1,0 +1,12 @@
+.venv/
+daten/
+runs/
+ergebnisse/frames/
+*.mp4
+*.pt
+__pycache__/
+*.zip
+code/eigene_daten_vorbereiten.py
+ergebnisse/abbildungen/laufzeiten.png
+ergebnisse/laufzeiten_clipA.csv
+ergebnisse/pruefung_eigene_6bilder/
