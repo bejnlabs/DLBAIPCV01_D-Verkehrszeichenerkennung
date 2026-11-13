@@ -139,8 +139,8 @@ Die exakten Versionen aller Pakete stehen in `umgebung.txt`.
 Daten, Videos und Modellgewichte sind wegen Größe und Lizenz nicht im
 Repository.
 
-**GTSDB:** Download über die Seite des Benchmarks
-(https://benchmark.ini.rub.de/gtsdb_dataset.html), Paket `FullIJCNN2013`.
+**GTSDB:** Download über das offizielle Archiv der Universität Kopenhagen
+(https://erda.ku.dk/public/archives/ff17dc924eba88d5d01a807357d6614c/published-archive.html), Paket `FullIJCNN2013`.
 Entpacken nach `daten/roh/FullIJCNN2013/`, dann:
 
 ```powershell
