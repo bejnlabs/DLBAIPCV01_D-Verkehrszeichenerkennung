@@ -229,8 +229,6 @@ python code/erstelle_abbildungen.py
 
 ## Lizenz
 
-[Lizenz festlegen]
-
 Ultralytics YOLO steht unter der AGPL-3.0. Wer dieses Projekt weitergibt
 oder als Dienst betreibt, muss deren Bedingungen beachten. Der GTSDB ist frei
 nutzbar, die Primärquelle soll zitiert werden.
