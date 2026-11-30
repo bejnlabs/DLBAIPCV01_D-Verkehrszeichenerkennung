@@ -10,11 +10,6 @@ einer von vier Kategorien zu: **Verbot, Gefahr, Gebot, Sonstige**. Trainiert
 wurde auf dem German Traffic Sign Detection Benchmark (GTSDB), getestet
 zusätzlich auf eigenen 4K-Aufnahmen bei Tag, Dämmerung, Nacht und Regen.
 
-Studienprojekt im Kurs DLBAIPCV01_D der IU Internationalen Hochschule,
-Bachelor Angewandte Künstliche Intelligenz.
-
-> **Demo-Video:** [Link folgt]
-
 ---
 
 ## Ergebnisse auf einen Blick
@@ -235,9 +230,7 @@ python code/erstelle_abbildungen.py
   https://doi.org/10.1109/CVPR.2016.91
 - Ultralytics YOLO11, https://github.com/ultralytics/ultralytics
 
-## Lizenz
-
-[Lizenz festlegen]
+## Hinweise zu Lizenzen
 
 Ultralytics YOLO steht unter der AGPL-3.0. Wer dieses Projekt weitergibt
 oder als Dienst betreibt, muss deren Bedingungen beachten. Der GTSDB ist frei
