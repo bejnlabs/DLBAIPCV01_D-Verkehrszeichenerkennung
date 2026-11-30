@@ -10,6 +10,11 @@ einer von vier Kategorien zu: **Verbot, Gefahr, Gebot, Sonstige**. Trainiert
 wurde auf dem German Traffic Sign Detection Benchmark (GTSDB), getestet
 zusätzlich auf eigenen 4K-Aufnahmen bei Tag, Dämmerung, Nacht und Regen.
 
+Studienprojekt im Kurs DLBAIPCV01_D der IU Internationalen Hochschule,
+Bachelor Angewandte Künstliche Intelligenz.
+
+> **Demo-Video:** [Link folgt]
+
 ---
 
 ## Ergebnisse auf einen Blick
@@ -41,6 +46,9 @@ zusätzlich auf eigenen 4K-Aufnahmen bei Tag, Dämmerung, Nacht und Regen.
   seitdem ist die Inferenz der größte Posten.
 - **Die Konfidenzschwelle ist kein Hebel.** Zwischen 0,15 und 0,5 werden pro
   Schritt etwa zwei Treffer gegen zwei Fehlalarme getauscht.
+- **Gezielte Augmentierung hilft kaum.** Stärkere Helligkeits-, Sättigungs-
+  und Größenvariation (Auswahl auf der GTSDB-Validierung) verschiebt die
+  Fehler auf eigenem Material, verringert sie aber nicht messbar.
 
 Ausführliche Methodik, Einschränkungen und Diskussion stehen im
 Projektbericht.
@@ -228,6 +236,8 @@ python code/erstelle_abbildungen.py
 - Ultralytics YOLO11, https://github.com/ultralytics/ultralytics
 
 ## Lizenz
+
+[Lizenz festlegen]
 
 Ultralytics YOLO steht unter der AGPL-3.0. Wer dieses Projekt weitergibt
 oder als Dienst betreibt, muss deren Bedingungen beachten. Der GTSDB ist frei
